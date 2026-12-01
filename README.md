@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
 | [0643-maximum-average-subarray-i](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0643-maximum-average-subarray-i) |
+| [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0697-degree-of-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
+| [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0697-degree-of-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0697-degree-of-an-array) |
 | [0745-prefix-and-suffix-search](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0745-prefix-and-suffix-search) |
 | [0904-fruit-into-baskets](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
@@ -587,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0606-construct-string-from-binary-tree) |
+| [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0700-search-in-a-binary-search-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -626,6 +629,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0606-construct-string-from-binary-tree) |
+| [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [0897-increasing-order-search-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0897-increasing-order-search-tree) |
 ## Breadth-First Search
@@ -650,6 +654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0542-01-matrix](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0542-01-matrix) |
+| [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [0773-sliding-puzzle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0773-sliding-puzzle) |
 ## Binary Tree
