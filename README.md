@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0389-find-the-difference) |
 | [0391-perfect-rectangle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0391-perfect-rectangle) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0398-random-pick-index](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0398-random-pick-index) |
 | [0409-longest-palindrome](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -491,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0384-shuffle-an-array) |
 | [0391-perfect-rectangle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0391-perfect-rectangle) |
 | [0396-rotate-function](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0396-rotate-function) |
+| [0398-random-pick-index](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0398-random-pick-index) |
 | [0400-nth-digit](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0400-nth-digit) |
 | [0412-fizz-buzz](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0412-fizz-buzz) |
 | [0492-construct-the-rectangle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0492-construct-the-rectangle) |
@@ -878,11 +880,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0382-linked-list-random-node) |
+| [0398-random-pick-index](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0398-random-pick-index) |
 ## Randomized
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0382-linked-list-random-node) |
 | [0384-shuffle-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0384-shuffle-an-array) |
+| [0398-random-pick-index](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0398-random-pick-index) |
 ## Newton's Method
 |  |
 | ------- |
