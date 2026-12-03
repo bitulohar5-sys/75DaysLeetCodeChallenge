@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0697-degree-of-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0704-binary-search) |
+| [0722-remove-comments](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0722-remove-comments) |
 | [0733-flood-fill](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0739-daily-temperatures) |
 | [0745-prefix-and-suffix-search](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0745-prefix-and-suffix-search) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0606-construct-string-from-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0606-construct-string-from-binary-tree) |
 | [0696-count-binary-substrings](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0696-count-binary-substrings) |
+| [0722-remove-comments](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0722-remove-comments) |
 | [0730-count-different-palindromic-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0730-count-different-palindromic-subsequences) |
 | [0745-prefix-and-suffix-search](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0745-prefix-and-suffix-search) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0777-swap-adjacent-in-lr-string) |
