@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0457-circular-array-loop](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0500-keyboard-row) |
+| [0519-random-flip-matrix](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0519-random-flip-matrix) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
@@ -499,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0412-fizz-buzz) |
 | [0492-construct-the-rectangle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0492-construct-the-rectangle) |
 | [0509-fibonacci-number](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
+| [0519-random-flip-matrix](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0519-random-flip-matrix) |
 | [0539-minimum-time-difference](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0539-minimum-time-difference) |
 | [0564-find-the-closest-palindrome](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0564-find-the-closest-palindrome) |
 | [0593-valid-square](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0593-valid-square) |
@@ -883,12 +885,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0382-linked-list-random-node](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0382-linked-list-random-node) |
 | [0398-random-pick-index](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0398-random-pick-index) |
+| [0519-random-flip-matrix](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0519-random-flip-matrix) |
 ## Randomized
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0382-linked-list-random-node) |
 | [0384-shuffle-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0384-shuffle-an-array) |
 | [0398-random-pick-index](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0398-random-pick-index) |
+| [0519-random-flip-matrix](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0519-random-flip-matrix) |
 ## Newton's Method
 |  |
 | ------- |
