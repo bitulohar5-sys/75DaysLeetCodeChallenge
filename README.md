@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0539-minimum-time-difference) |
 | [0542-01-matrix](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
+| [0561-array-partition](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
 | [0643-maximum-average-subarray-i](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0643-maximum-average-subarray-i) |
 | [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0472-concatenated-words) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0539-minimum-time-difference](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0539-minimum-time-difference) |
+| [0561-array-partition](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0977-squares-of-a-sorted-array) |
@@ -806,6 +808,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0409-longest-palindrome) |
 | [0420-strong-password-checker](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0420-strong-password-checker) |
+| [0561-array-partition](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
 ## Graph Theory
 |  |
@@ -854,6 +857,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0274-h-index) |
+| [0561-array-partition](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
 ## Algorithm X
 |  |
