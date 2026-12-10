@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0205-isomorphic-strings) |
@@ -466,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0211-design-add-and-search-words-data-structure) |
@@ -564,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0160-intersection-of-two-linked-lists) |
@@ -1073,4 +1076,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
