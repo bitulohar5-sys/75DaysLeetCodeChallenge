@@ -457,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0232-implement-queue-using-stacks) |
 | [0316-remove-duplicate-letters](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0316-remove-duplicate-letters) |
+| [0341-flatten-nested-list-iterator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0341-flatten-nested-list-iterator) |
 | [0394-decode-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0496-next-greater-element-i) |
@@ -474,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0232-implement-queue-using-stacks) |
 | [0284-peeking-iterator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0284-peeking-iterator) |
 | [0304-range-sum-query-2d-immutable](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0304-range-sum-query-2d-immutable) |
+| [0341-flatten-nested-list-iterator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0341-flatten-nested-list-iterator) |
 | [0384-shuffle-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0384-shuffle-an-array) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0707-design-linked-list](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0707-design-linked-list) |
@@ -482,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0232-implement-queue-using-stacks) |
+| [0341-flatten-nested-list-iterator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0341-flatten-nested-list-iterator) |
 ## Math
 |  |
 | ------- |
@@ -616,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0337-house-robber-iii) |
+| [0341-flatten-nested-list-iterator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0341-flatten-nested-list-iterator) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
@@ -653,6 +657,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0310-minimum-height-trees](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0310-minimum-height-trees) |
 | [0337-house-robber-iii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0337-house-robber-iii) |
+| [0341-flatten-nested-list-iterator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0341-flatten-nested-list-iterator) |
 | [0365-water-and-jug-problem](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0365-water-and-jug-problem) |
 | [0399-evaluate-division](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0417-pacific-atlantic-water-flow) |
@@ -1058,6 +1063,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0284-peeking-iterator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0284-peeking-iterator) |
+| [0341-flatten-nested-list-iterator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0341-flatten-nested-list-iterator) |
 ## Brainteaser
 |  |
 | ------- |
