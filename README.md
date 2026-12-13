@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
+| [0126-word-ladder-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0133-clone-graph) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
+| [0126-word-ladder-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0140-word-break-ii) |
@@ -679,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0112-path-sum) |
+| [0126-word-ladder-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
@@ -818,6 +821,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0113-path-sum-ii) |
+| [0126-word-ladder-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0126-word-ladder-ii) |
 | [0140-word-break-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0212-word-search-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0301-remove-invalid-parentheses) |
@@ -965,6 +969,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0127-word-ladder) |
 | [0773-sliding-puzzle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0773-sliding-puzzle) |
 ## Floyd's Cycle Finding Algorithm
