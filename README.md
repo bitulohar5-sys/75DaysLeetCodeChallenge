@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0095-unique-binary-search-trees-ii) |
@@ -591,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0024-swap-nodes-in-pairs) |
+| [0044-wildcard-matching](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0044-wildcard-matching) |
 | [0143-reorder-list](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0206-reverse-linked-list) |
@@ -837,6 +840,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0179-largest-number) |
