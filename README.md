@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/1046-last-stone-weight) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0238-product-of-array-except-self) |
 | [0304-range-sum-query-2d-immutable](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0304-range-sum-query-2d-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -439,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0907-sum-of-subarray-minimums) |
 | [0935-knight-dialer](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0935-knight-dialer) |
 | [1012-numbers-with-repeated-digits](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/1012-numbers-with-repeated-digits) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -1108,4 +1111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0146-lru-cache) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
