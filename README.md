@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
 | [0643-maximum-average-subarray-i](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0643-maximum-average-subarray-i) |
+| [0659-split-array-into-consecutive-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0697-degree-of-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0704-binary-search) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
+| [0659-split-array-into-consecutive-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0697-degree-of-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0697-degree-of-an-array) |
 | [0745-prefix-and-suffix-search](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0745-prefix-and-suffix-search) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0407-trapping-rain-water-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0407-trapping-rain-water-ii) |
 | [0420-strong-password-checker](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0420-strong-password-checker) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
+| [0659-split-array-into-consecutive-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/1046-last-stone-weight) |
@@ -874,6 +877,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0420-strong-password-checker](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0420-strong-password-checker) |
 | [0561-array-partition](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
+| [0659-split-array-into-consecutive-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Graph Theory
 |  |
