@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0127-word-ladder) |
+| [0131-palindrome-partitioning](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0151-reverse-words-in-a-string) |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0131-palindrome-partitioning](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0198-house-robber) |
@@ -852,6 +854,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0126-word-ladder-ii) |
+| [0131-palindrome-partitioning](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0212-word-search-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0301-remove-invalid-parentheses) |
