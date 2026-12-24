@@ -535,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0326-power-of-three) |
 | [0365-water-and-jug-problem](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0365-water-and-jug-problem) |
 | [0368-largest-divisible-subset](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0368-largest-divisible-subset) |
@@ -1111,6 +1112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
