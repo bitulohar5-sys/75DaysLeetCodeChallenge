@@ -556,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0539-minimum-time-difference) |
 | [0564-find-the-closest-palindrome](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0564-find-the-closest-palindrome) |
 | [0593-valid-square](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0593-valid-square) |
+| [0672-bulb-switcher-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0866-prime-palindrome](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0866-prime-palindrome) |
 | [1012-numbers-with-repeated-digits](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/1012-numbers-with-repeated-digits) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
@@ -704,6 +705,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0606-construct-string-from-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [0897-increasing-order-search-tree](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0897-increasing-order-search-tree) |
@@ -733,6 +735,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0542-01-matrix](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0690-employee-importance](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [0773-sliding-puzzle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0773-sliding-puzzle) |
@@ -829,6 +832,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0393-utf-8-validation](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0393-utf-8-validation) |
 | [0397-integer-replacement](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0397-integer-replacement) |
 | [0401-binary-watch](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0693-binary-number-with-alternating-bits) |
 ## Union-Find
 |  |
