@@ -556,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0398-random-pick-index](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0398-random-pick-index) |
 | [0400-nth-digit](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0400-nth-digit) |
 | [0412-fizz-buzz](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0412-fizz-buzz) |
+| [0479-largest-palindrome-product](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0479-largest-palindrome-product) |
 | [0492-construct-the-rectangle](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0492-construct-the-rectangle) |
 | [0509-fibonacci-number](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [0519-random-flip-matrix](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0519-random-flip-matrix) |
@@ -966,6 +967,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0204-count-primes) |
+| [0479-largest-palindrome-product](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0479-largest-palindrome-product) |
 ## Primality Test
 |  |
 | ------- |
