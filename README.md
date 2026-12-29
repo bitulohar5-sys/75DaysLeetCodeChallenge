@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2104-sum-of-subarray-ranges) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -463,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1012-numbers-with-repeated-digits](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/1012-numbers-with-repeated-digits) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Sliding Window
 |  |
 | ------- |
@@ -851,6 +853,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0401-binary-watch](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0401-binary-watch) |
 | [0672-bulb-switcher-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0693-binary-number-with-alternating-bits) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Union-Find
 |  |
 | ------- |
@@ -917,12 +920,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0997-find-the-town-judge) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0310-minimum-height-trees) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Memoization
 |  |
 | ------- |
@@ -1169,4 +1174,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0032-longest-valid-parentheses) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
