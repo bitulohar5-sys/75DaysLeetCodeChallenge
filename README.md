@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0977-squares-of-a-sorted-array) |
 | [0997-find-the-town-judge](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/1046-last-stone-weight) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2104-sum-of-subarray-ranges) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0792-number-of-matching-subsequences) |
 | [0904-fruit-into-baskets](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0997-find-the-town-judge) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -294,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0777-swap-adjacent-in-lr-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0792-number-of-matching-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0792-number-of-matching-subsequences) |
 | [0796-rotate-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0796-rotate-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
@@ -337,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0383-ransom-note) |
 | [0621-task-scheduler](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0621-task-scheduler) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quickselect
 |  |
