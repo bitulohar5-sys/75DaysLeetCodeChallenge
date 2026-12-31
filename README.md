@@ -924,6 +924,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0997-find-the-town-judge) |
+| [1791-find-center-of-star-graph](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
