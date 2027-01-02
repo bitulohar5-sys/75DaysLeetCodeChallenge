@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0792-number-of-matching-subsequences) |
 | [0904-fruit-into-baskets](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0997-find-the-town-judge) |
+| [1796-second-largest-digit-in-a-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3842-toggle-light-bulbs) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0777-swap-adjacent-in-lr-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0792-number-of-matching-subsequences](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0792-number-of-matching-subsequences) |
 | [0796-rotate-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/0796-rotate-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bitulohar5-sys/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
